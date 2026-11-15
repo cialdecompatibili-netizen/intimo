@@ -4,6 +4,8 @@ Appunti di partenza per un nuovo sito/brand ispirato ai grandi marchi di intimo 
 Fonte: menu pubblico del sito di un grande marchio di intimo (qui chiamato "Riferimento A"), letto online il 15/11/2026.
 REGOLA: nel sito nuovo NON si copiano nomi di collezioni, nomi di linee, marchi ospitati, testi, foto o slogan del riferimento. Si prende solo la STRUTTURA e la logica. Nomi e collezioni si inventano.
 
+**Nome brand scelto da Mirco (15/11/2026): vanessalodi** (da verificare: dominio e marchio liberi). Per domani: clonare il template con questo nome.
+
 ## 1. Filosofia (lettura mia, da validare)
 - Il cliente compra per OCCASIONE e per UMORE, non solo per tipo di capo: tutti i giorni, serata fuori, sposa, casa, mare, sport, regalo.
 - Il prodotto "ingresso" e' economico e ripetibile (mutandine, pigiami, creme, profumi spray). Il prodotto "vetrina" e' emotivo (completi, babydoll, corsetti).
